@@ -1,0 +1,1 @@
+export interface Obra {\n  id?: number;\n  titulo?: string;\n  descripcion?: string;\n  precio?: number;\n  artistaId?: number;\n  categoriaId?: number;\n  imagenUrl?: string;\n}}\n

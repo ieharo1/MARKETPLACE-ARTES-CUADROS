@@ -1,0 +1,1 @@
+export interface Artista {\n  id?: number;\n  nombre?: string;\n  bio?: string;\n  pais?: string;\n}}\n

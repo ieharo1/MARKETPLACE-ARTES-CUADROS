@@ -1,0 +1,17 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/practica_nro07
+    username: practica_nro07
+    password: practica_nro07
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+jwt:
+  secret: "practica_nro07_secret_key_2026"
+  expiration: 86400000
